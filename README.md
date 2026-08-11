@@ -55,7 +55,7 @@ Weather-Forecast/
 ├── current-weather.png
 ├── air-quality.png
 └── 5-day-forecast.png
-
+```
 ## Screenshots
 
 ### Current Weather
